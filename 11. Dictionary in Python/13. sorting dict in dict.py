@@ -13,7 +13,7 @@ print(answer)
 
 
 """
-zip() method = deita list ke aksathe jora lagiye dei - 
+zip() method = eita list ke aksathe jora lagiye dei - 
 
 names = ["Akash", "Anjali", "Rahul"]
 marks = [97, 90, 92]
