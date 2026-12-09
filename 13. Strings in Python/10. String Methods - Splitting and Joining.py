@@ -14,7 +14,7 @@ my_list = ["a", "k", "a", "s", "h"]
 answer = "".join(my_list)
 print(answer)
 
-# If i want to handle number
+# If i want to handle numbers
 my_list = ["a", "k", "a", "s", "h", 5, 10]
 answer = "".join(str(ch) for ch in my_list)
 print(answer)
