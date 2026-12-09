@@ -11,6 +11,7 @@ names = input("Enter names = ")
 
 
 def sorted_names(names):
+
     split_names = names.split(",")
 
     sort_names = sorted(split_names)
