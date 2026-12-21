@@ -1,3 +1,5 @@
+# Aktai jinis diffent different form e dekhake polymorphism bole
+
 class Shape:
     def area(self):
         return 0
