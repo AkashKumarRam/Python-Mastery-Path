@@ -11,3 +11,13 @@ x mode = Etai jodi file already exists kore tahole FileExistsError throw korbe a
 """
 with open("openworld.txt", "x") as f:
     f.write("Hello Akash\n")
+
+"""
+Relative Path = Dhoro ami "hello.txt" file ke read korte chai, tokhon amar
+                code File Handling File er modhe etake find kore read korbe.
+                etake relative path bole.
+
+Absolute Path = Dhoro ami chai "hello.txt" file take read korte hobe. ar 
+                setake puro pc te find kore read korte tokhon setake absolute
+                path diye find korte hoi.
+"""
