@@ -13,6 +13,6 @@ with open("new.txt", "w") as f:
     f.write("Hello Python\n")
     f.write("You are the best\n")
 
-lines = ["Hello Akash\n", "You are the best coder\n", "Start your python journey"]
+lines = ["Hello Akash\n", "You are the best coder\n", "Start your python journey\n"]
 with open("new.txt", "w") as f:
     f.writelines(lines)
