@@ -1,0 +1,13 @@
+Python File Handling Practice Log
+Date: 2026-12-22
+Author: Rahul
+
+Tasks Completed:
+1. Multilevel and multiple inheritance
+2. MRO and polymorphism
+3. Dunder methods (__str__, __repr__, __len__)
+4. Custom exceptions and re-raising
+
+Notes:
+- Always use `with open(...)` so the file closes automatically.
+- Check encoding="utf-8" when reading or writing text files.
