@@ -19,3 +19,28 @@ print(m.ceil(6.1))
 # print(sqrt(100))
 # print(floor(100.4))
 # print(ceil(100.1))
+
+
+import random
+
+# Eta 0.0 - 1.0 porjonto random number debe
+print(random.random())
+
+print(random.randint(1, 10))
+
+my_list = ["Akash", "Anjali", "Monu", "Subarat"]
+
+# Choice akta list nei ar randomly sei list er bhetorer value ke print kore
+print(random.choice(my_list))
+
+random.shuffle(my_list)
+print(my_list)
+
+
+import datetime
+
+today = datetime.date.today()
+print(today)
+
+now = datetime.datetime.now()
+print(now)
